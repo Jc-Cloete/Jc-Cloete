@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile-banner.svg" alt="Jc Cloete, Senior Full-Stack Developer" width="100%" />
+  <img src="./assets/profile-banner-rule-30.png" alt="Jc Cloete, Senior Full-Stack Developer" width="100%" />
 </p>
 
 <p align="center">
