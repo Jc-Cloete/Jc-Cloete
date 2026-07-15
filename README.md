@@ -10,9 +10,9 @@
   <a href="mailto:jcccloete97@gmail.com">Email</a>
 </p>
 
-I take ownership of difficult systems and leave teams with software they can understand, trust and keep building on.
+Programming clicked for me as a kid, somewhere between a Bash script that pretended to hold a conversation and programmable turtles in Minecraft. The technology has changed quite a bit since then; the magic has not. Software is still the most powerful way I know to take a difficult problem apart and make something useful from it.
 
-I have spent 8+ years working across web, mobile and backend systems in digital security, fintech, document verification and property technology. I am based in the Western Cape, South Africa. I am looking for a senior full-stack or technical-lead role and am open to relocating for the right one.
+Over the past 8+ years, I have built web, mobile and backend systems across digital security, fintech, document verification and property technology.
 
 ## Selected work
 
