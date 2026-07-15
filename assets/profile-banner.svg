@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Jc Cloete, Senior Full-Stack Developer</title>
+  <desc id="desc">A navy banner with a subtle square grid, lavender and sakura light, and the words Jc Cloete, Senior Full-Stack Developer.</desc>
+
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101735" />
+      <stop offset="0.58" stop-color="#161c3e" />
+      <stop offset="1" stop-color="#221b3f" />
+    </linearGradient>
+
+    <radialGradient id="lavender-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#8e7dff" stop-opacity="0.42" />
+      <stop offset="1" stop-color="#8e7dff" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="sakura-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#e8b8d0" stop-opacity="0.32" />
+      <stop offset="1" stop-color="#e8b8d0" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="accent-line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8e7dff" />
+      <stop offset="1" stop-color="#e8b8d0" />
+    </linearGradient>
+
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#c9c3e8" stroke-opacity="0.10" stroke-width="1" />
+    </pattern>
+
+    <filter id="soften" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="10" />
+    </filter>
+  </defs>
+
+  <rect width="1200" height="300" rx="24" fill="url(#background)" />
+  <rect width="1200" height="300" rx="24" fill="url(#grid)" />
+
+  <circle cx="1080" cy="48" r="230" fill="url(#lavender-glow)" filter="url(#soften)" />
+  <circle cx="1020" cy="290" r="210" fill="url(#sakura-glow)" filter="url(#soften)" />
+
+  <g fill="none" stroke-linecap="round">
+    <path d="M 885 66 C 984 22, 1090 54, 1160 136" stroke="#8e7dff" stroke-opacity="0.42" stroke-width="2" />
+    <path d="M 860 226 C 972 276, 1082 256, 1178 174" stroke="#e8b8d0" stroke-opacity="0.36" stroke-width="2" />
+    <circle cx="984" cy="70" r="5" fill="#8e7dff" stroke="none" />
+    <circle cx="1100" cy="218" r="5" fill="#e8b8d0" stroke="none" />
+  </g>
+
+  <rect x="72" y="72" width="5" height="156" rx="2.5" fill="url(#accent-line)" />
+
+  <text x="112" y="142" fill="#f8f7fc" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="64" font-weight="700" letter-spacing="1">Jc Cloete</text>
+  <text x="116" y="192" fill="#c9c3e8" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="24" font-weight="600" letter-spacing="4">SENIOR FULL-STACK DEVELOPER</text>
+  <text x="116" y="232" fill="#e8b8d0" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="500">Own difficult systems. Leave them better.</text>
+</svg>
