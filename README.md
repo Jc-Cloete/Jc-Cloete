@@ -14,7 +14,7 @@ Programming clicked for me as a kid, somewhere between a Bash script that preten
 
 Over the past 8+ years, I have built web, mobile and backend systems across digital security, fintech, document verification and property technology.
 
-## Selected work
+## What I've been building
 
 ### [Shipment Pulse](https://github.com/Jc-Cloete/Shipment-Pulse)
 
